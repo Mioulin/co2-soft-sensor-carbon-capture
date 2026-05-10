@@ -1,0 +1,81 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Jupyter
+*/.ipynb_checkpoints/*
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.env
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Generated results / outputs
+results/*.npy
+outputs/
+runs/
+wandb/
+
+# Model checkpoints / trained models
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Local Claude / chat / session exports
+session-export*/
+*.jsonl
+claude*
+*conversation*
+*transcript*
+
+# Root generated numpy arrays
+*.npy
+
+# Saved TensorFlow/Keras model artifacts
+DAE/
+*.pb
+variables/
+
+# Draft / scratch notebooks
+*sketch*
+*THISONE*
+
+# Saved TensorFlow/Keras model artifacts
+DAE/
+*.pb
+variables/
+
+# Root generated numpy arrays
+*.npy
+
+# Draft / scratch notebooks
+*sketch*
+*THISONE*
